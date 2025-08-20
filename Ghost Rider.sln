@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{AB29DC21-3B98-A8C5-F330-F2BB250CA128}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{7D88BD5E-F10C-FD70-8D48-FA17BE84C564}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB29DC21-3B98-A8C5-F330-F2BB250CA128}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB29DC21-3B98-A8C5-F330-F2BB250CA128}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB29DC21-3B98-A8C5-F330-F2BB250CA128}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB29DC21-3B98-A8C5-F330-F2BB250CA128}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D88BD5E-F10C-FD70-8D48-FA17BE84C564}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D88BD5E-F10C-FD70-8D48-FA17BE84C564}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D88BD5E-F10C-FD70-8D48-FA17BE84C564}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D88BD5E-F10C-FD70-8D48-FA17BE84C564}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
